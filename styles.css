@@ -213,6 +213,19 @@ a {
   text-decoration: line-through;
 }
 
+.price-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.price-after {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
 /* Black Friday strip */
 
 .promo-strip {
@@ -988,6 +1001,10 @@ a {
 
   .duo .price-now {
     line-height: 48px;
+  }
+
+  .duo .price-block {
+    align-items: flex-end;
   }
 
   .about {
